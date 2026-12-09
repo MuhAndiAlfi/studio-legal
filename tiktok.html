@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>FREYHEIR: returning to the app</title>
+<link rel="stylesheet" href="style.css">
+<script>
+  // TikTok does not accept localhost as a redirect URI. This page only hands the login result
+  // (code and state) to FREYHEIR running on the same computer. Nothing is stored or sent anywhere else.
+  location.replace('http://localhost:4330/oauth/tiktok' + location.search);
+</script>
+</head>
+<body>
+<main>
+<h1>Returning to FREYHEIR</h1>
+<p>If nothing happens, make sure FREYHEIR is running on this computer and try connecting again.</p>
+<p class="meta"><a href="privacy.html">Privacy Policy</a></p>
+</main>
+</body>
+</html>
